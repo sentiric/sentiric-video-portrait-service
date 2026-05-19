@@ -1,13 +1,9 @@
 import os
 
 class Settings:
-    APP_NAME = "Sentiric Portrait Animation Engine"
+    APP_NAME = "Sentiric Portrait Engine"
     APP_VERSION = "1.0.0"
-    ENV = os.getenv("ENV", "production")
     DEVICE = os.getenv("VIDEO_SERVICE_DEVICE", "cuda")
-    
-    # LivePortrait veya benzeri model ID
-    MODEL_ID = os.getenv("PORTRAIT_MODEL_ID", "KwaiVGI/LivePortrait")
     
     HTTP_PORT = int(os.getenv("PORTRAIT_SERVICE_HTTP_PORT", "16160"))
     GRPC_PORT = int(os.getenv("PORTRAIT_SERVICE_GRPC_PORT", "16161"))
